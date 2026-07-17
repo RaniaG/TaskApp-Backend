@@ -27,7 +27,7 @@
     </PackageReference>
     <PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.2.0" />
     <PackageReference Include="Abp.AspNetCore.TestBase" Version="4.3.0" />
-    <PackageReference Include="AngleSharp" Version="0.10.1" />
+    <PackageReference Include="AngleSharp" Version="1.5.0" />
   </ItemGroup>
   <ItemGroup>
     <Service Include="{82a7f48d-3b50-4b1e-b82e-3ada8210c358}" />
